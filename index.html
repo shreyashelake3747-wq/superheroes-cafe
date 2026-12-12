@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Superheroes Cafe | Kodoli</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    ⚡ GREAT COFFEE • QUICK BITES • SUPER VIBES ⚡
+</div>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="navbar">
+
+        <a href="#home" class="logo">
+            ★ SUPERHEROES <span>CAFE</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="tel:09545487300" class="call-btn">
+            Call Us
+        </a>
+
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="subtitle">WELCOME TO YOUR HAPPY PLACE</p>
+
+        <h1>
+            GOOD FOOD.<br>
+            <span>SUPER</span> MOOD.
+        </h1>
+
+        <p class="hero-description">
+            Enjoy great coffee, delicious quick bites and a cozy
+            cafe atmosphere. Meet friends, study with your laptop
+            or take a tasty break at Superheroes Cafe.
+        </p>
+
+        <a href="#menu" class="primary-btn">
+            Explore Our Menu
+        </a>
+
+        <a href="#contact" class="secondary-btn">
+            Find Our Cafe
+        </a>
+
+    </div>
+
+    <div class="hero-image"></div>
+
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+
+    <div class="highlight-card">
+        <span>☕</span>
+        <h3>Great Coffee</h3>
+        <p>Everyday refreshment</p>
+    </div>
+
+    <div class="highlight-card">
+        <span>💻</span>
+        <h3>Laptop Friendly</h3>
+        <p>Work and study</p>
+    </div>
+
+    <div class="highlight-card">
+        <span>🍕</span>
+        <h3>Quick Bites</h3>
+        <p>Snacks and meals</p>
+    </div>
+
+    <div class="highlight-card">
+        <span>🅿️</span>
+        <h3>Free Parking</h3>
+        <p>Lot and street parking</p>
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+
+    <div class="about-container">
+
+        <div class="about-image"></div>
+
+        <div class="about-content">
+
+            <p class="subtitle">ABOUT OUR CAFE</p>
+
+            <h2>Your Everyday Hangout Spot</h2>
+
+            <p>
+                Welcome to <b>Superheroes Cafe</b>, located near
+                ICICI Bank, Kodoli, Maharashtra.
+
+                Come in for breakfast, dessert, coffee or small plates.
+                Enjoy a casual, cozy and trendy atmosphere.
+            </p>
+
+            <div class="facilities">
+
+                <p>★ Solo dining</p>
+                <p>★ Groups welcome</p>
+                <p>★ University students</p>
+                <p>★ Good for kids</p>
+                <p>★ High chairs</p>
+                <p>★ Kids' menu</p>
+                <p>★ Seating and table service</p>
+                <p>★ NFC mobile payments</p>
+
+            </div>
+
+            <a href="tel:09545487300" class="primary-btn">
+                Contact Cafe
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MENU SECTION -->
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading">
+
+        <p class="subtitle">DELICIOUS FOOD FOR EVERY CRAVING</p>
+
+        <h2>Our Food Menu</h2>
+
+        <p>
+            Discover delicious food options at Superheroes Cafe.
+        </p>
+
+    </div>
+
+    <!-- MENU FILTERS -->
+    <div class="menu-filters">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+
+        <button class="filter-btn" data-filter="burger">Burgers</button>
+
+        <button class="filter-btn" data-filter="snack">Quick Bites</button>
+
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+
+    </div>
+
+    <div class="menu-container">
+
+        <!-- PIZZA -->
+        <div class="food-card" data-category="pizza">
+
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Vegetable Pizza">
+
+            <div class="food-info">
+
+                <h3>Classic Veg Pizza</h3>
+
+                <p>Fresh vegetables topped with delicious cheese.</p>
+
+                <div class="food-price">Price: Ask at cafe</div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card" data-category="pizza">
+
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85" alt="Cheese Corn Pizza">
+
+            <div class="food-info">
+
+                <h3>Cheese Corn Pizza</h3>
+
+                <p>Sweet corn, cheese and a delicious pizza base.</p>
+
+                <div class="food-price">Price: Ask at cafe</div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card" data-category="pizza">
+
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=85" alt="Paneer Pizza">
+
+            <div class="food-info">
+
+                <h3>Paneer Tikka Pizza</h3>
+
+                <p>Paneer topping with a cheesy finish.</p>
+
+                <div class="food-price">Price: Ask at cafe</div>
+
+            </div>
+
+        </div>
+
+        <!-- BURGERS -->
+        <div class="food-card" data-category="burger">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Aloo Tikki Burger">
+
+            <div class="food-info">
+
+                <h3>Aloo Tikki Burger</h3>
+
+                <p>Crispy potato patty in a soft burger bun.</p>
+
+                <div class="food-price">Reference: ₹40*</div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card" data-category="burger">
+
+            <img src="https://cdn.pixabay.com/photo/2025/02/26/11/22/cheeseburger-9432851_1280.jpg" alt="Cheese Burger">
+
+            <div class="food-info">
+
+                <h3>Cheese Burger</h3>
+
+                <p>A classic burger with a cheesy layer.</p>
+
+                <div class="food-price">Reference: ₹50*</div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card" data-category="burger">
+
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=85" alt="Paneer Burger">
+
+            <div class="food-info">
+
+                <h3>Paneer Burger</h3>
+
+                <p>Paneer patty with fresh vegetables and sauces.</p>
+
+                <div class="food-price">Reference: ₹90*</div>
+
+            </div>
+
+        </div>
+
+        <!-- QUICK BITES -->
+        <div class="food-card" data-category="snack">
+
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=85" alt="French Fries">
+
+            <div class="food-info">
+
+                <h3>French Fries</h3>
+
+                <p>Golden and crispy potato fries.</p>
+
+                <div class="food-price">Reference: ₹40*</div>
+
+            </div>
+
+        </div>
+
+        <div class="food-card" data-category="snack">
+
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=85" alt="Veg Sandwich">
+
+            <div class="food-info">
+
+                <h3>Veg Grilled Sandwich</h3>
+
+                <p>Toasted sandwich with vegetable filling.</p>
+
+                <div class="food-price">Price: Ask at cafe</div>
+
+            </div>
+
+        </div>
+
+        <!-- DESSERT -->
+        <div class="food-card" data-category="dessert">
+
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85" alt="Ice Cream">
+
+            <div class="food-info">
+
+                <h3>Ice Cream Dessert</h3>
+
+                <p>A cool and creamy sweet treat.</p>
+
+                <div class="food-price">Price: Ask at cafe</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="price-note">
+        *Reference prices are from your previous cafe menu, not confirmed
+        Superheroes Cafe prices. Confirm all prices and food availability
+        with the cafe before publishing. Pizza, sandwich and dessert prices
+        were not provided. Mocktails are omitted because their prices were
+        not visible in the supplied menu photo.
+    </p>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+
+    <div class="section-heading">
+
+        <p class="subtitle">HOW CAN WE SERVE YOU?</p>
+
+        <h2>Our Cafe Services</h2>
+
+    </div>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <span>🍽️</span>
+            <h3>Dine-In</h3>
+            <p>Enjoy seating and table service in a cozy atmosphere.</p>
+        </div>
+
+        <div class="service-card">
+            <span>🛍️</span>
+            <h3>Takeaway</h3>
+            <p>Pick up your favourite food and coffee.</p>
+        </div>
+
+        <div class="service-card">
+            <span>🛵</span>
+            <h3>Delivery</h3>
+            <p>Call the cafe to check delivery availability.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+
+    <h2>Ready for a Super Break?</h2>
+
+    <p>Great coffee and tasty bites are waiting for you.</p>
+
+    <a href="tel:09545487300" class="cta-btn">
+        Call 09545487300
+    </a>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section" id="contact">
+
+    <div class="section-heading">
+
+        <p class="subtitle">COME SAY HELLO</p>
+
+        <h2>Contact & Location</h2>
+
+        <p>We look forward to welcoming you!</p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-details">
+
+            <div class="contact-card">
+
+                <h3>📍 Address</h3>
+
+                <p>
+                    Near ICICI Bank,<br>
+                    Kodoli, Maharashtra 416114
+                </p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <h3>📞 Phone</h3>
+
+                <p>
+                    <a href="tel:09545487300">09545487300</a>
+                </p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <h3>⭐ Reviews</h3>
+
+                <p>61 reviews (as provided).</p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <h3>✨ Facilities</h3>
+
+                <p>
+                    Breakfast • Dessert • Seating<br>
+                    Kids' menu • High chairs<br>
+                    Free parking • NFC payments
+                </p>
+
+            </div>
+
+        </div>
+
+        <iframe
+            class="map"
+            title="Superheroes Cafe location"
+            src="https://www.google.com/maps?q=near%20ICICI%20Bank%2C%20Kodoli%2C%20Maharashtra%20416114&output=embed"
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © <span id="year"></span>
+        <b>Superheroes Cafe</b> |
+        Kodoli, Maharashtra
+    </p>
+
+    <p>Made with ★</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
